@@ -1,0 +1,71 @@
+@import "tailwindcss";
+/* @import "tailwindcss"; */
+
+body{
+
+background:#050510;
+color:white;
+font-family:Inter, sans-serif;
+
+}
+
+::-webkit-scrollbar{
+width:6px;
+}
+
+::-webkit-scrollbar-thumb{
+background:#7c3aed;
+border-radius:10px;
+}
+
+body{
+background:#050510;
+color:white;
+}
+
+
+
+/* Dark Space Theme
+Galaxy Purple
+Neon Blue Glow
+Glass UI */
+
+
+
+
+/* @import "./styles/tailwind.css";
+@import "./styles/global.css";
+@import "./styles/animations.css";
+
+body{
+
+background:#050510;
+color:white;
+font-family:Inter, sans-serif;
+
+}
+
+/* DARK SPACE THEME */
+
+.app-bg{
+
+background:
+radial-gradient(circle at 20% 20%, #1e1b4b 0%, transparent 40%),
+radial-gradient(circle at 80% 80%, #312e81 0%, transparent 40%),
+#050510;
+
+min-height:100vh;
+
+}
+
+/* GLASS PANEL */
+
+.panel{
+
+background:#0b0f19;
+
+border:1px solid #1c2030;
+
+border-radius:12px;
+
+} */

@@ -1,0 +1,82 @@
+# WhatsApp session (IMPORTANT)
+server/.wwebjs_auth/
+
+# Temp / session data
+*.session
+*.cache
+
+
+# =========================
+# Dependencies
+# =========================
+node_modules/
+
+# =========================
+# Environment Variables 🔐
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# =========================
+# Build / Output
+# =========================
+dist/
+build/
+out/
+
+# =========================
+# Temporary / Cache
+# =========================
+tmp/
+temp/
+.cache/
+*.cache
+
+# =========================
+# WhatsApp Session (VERY IMPORTANT 🚫)
+# =========================
+server/.wwebjs_auth/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Coverage / Testing
+# =========================
+coverage/
+
+# =========================
+# Uploads / Large Files
+# =========================
+uploads/
+*.csv
+*.xlsx
+*.jsonl
+
+# =========================
+# Security Keys 🔐
+# =========================
+*.pem
+*.key
+secret.key

@@ -1,0 +1,93 @@
+.fade-in{
+
+animation:fadeIn .4s ease;
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+transform:translateY(10px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+
+
+
+/* FADE IN */
+
+.fade-in{
+animation: fadeIn 0.4s ease forwards;
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(10px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* SCALE IN */
+
+.scale-in{
+animation: scaleIn 0.25s ease forwards;
+}
+
+@keyframes scaleIn{
+from{
+opacity:0;
+transform:scale(0.95);
+}
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+
+/* GLOW PULSE */
+
+.glow{
+animation: glowPulse 2s infinite alternate;
+}
+
+@keyframes glowPulse{
+from{
+box-shadow:0 0 5px #7c3aed;
+}
+to{
+box-shadow:0 0 20px #7c3aed;
+}
+}
+
+/* FLOAT */
+
+.float{
+animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0px);
+}
+50%{
+transform:translateY(-10px);
+}
+100%{
+transform:translateY(0px);
+}
+}
