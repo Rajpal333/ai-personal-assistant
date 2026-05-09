@@ -1,38 +1,3 @@
-// import { create } from "zustand"
-
-// const useAuthStore = create((set)=>({
-
-// user:null,
-// token:null,
-
-// login:(token,user)=>{
-
-// localStorage.setItem("token",token)
-
-// set({
-// token,
-// user
-// })
-
-// },
-
-// logout:()=>{
-
-// localStorage.removeItem("token")
-
-// set({
-// token:null,
-// user:null
-// })
-
-// }
-
-// }))
-
-// export default useAuthStore
-
-
-
 import React from "react"
 import { create } from "zustand"
 
